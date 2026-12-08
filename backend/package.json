@@ -1,0 +1,22 @@
+{
+  "name": "divineeasstitva-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Divinee Asstitva API: catalogue, accounts, orders, payments and the admin panel.",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "db:setup": "node --env-file-if-exists=.env db/setup.js",
+    "db:import": "node --env-file-if-exists=.env db/importWordpress.js",
+    "admin": "node --env-file-if-exists=.env db/admin.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "mysql2": "^3.26.1"
+  }
+}
