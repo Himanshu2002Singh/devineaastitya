@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
 // In development the API runs on :4100 (backend/); /api and /uploads are forwarded to it so cookies stay same-origin.
-const API = 'http://localhost:4100';
+const API = 'https://api.divineeasstitva.com';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
