@@ -56,7 +56,7 @@ export default function Footer() {
           ))}
         </div>
       </div>
-      <p className="border-t border-white/10 py-4 text-center text-xs">© {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
+      <p className="border-t border-white/10 py-4 text-center text-xs">© {new Date().getFullYear()} {SITE.name}. All rights reserved. | Designed and developed by Trusting Brains</p>
     </footer>
   );
 }
