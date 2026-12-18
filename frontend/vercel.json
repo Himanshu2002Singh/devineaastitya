@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://api.divineeasstitva.com/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://api.divineeasstitva.com/uploads/:path*"
+    },
+    {
+      "source": "/((?!api/|uploads/|assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
